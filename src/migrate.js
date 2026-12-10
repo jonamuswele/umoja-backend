@@ -13,7 +13,7 @@ const seedPath = path.resolve(__dirname, '../seed.sql');
 console.log('🔄 Re-initializing clean production Umoja Terra database...');
 
 try {
-  // Remove existing sqlite db and wal files if they exist to start completely clean for production
+  // Remove existing sqlite db and wal files if they exist hjhsjs to start completely clean for production
   if (fs.existsSync(dbPath)) fs.unlinkSync(dbPath);
   if (fs.existsSync(`${dbPath}-shm`)) fs.unlinkSync(`${dbPath}-shm`);
   if (fs.existsSync(`${dbPath}-wal`)) fs.unlinkSync(`${dbPath}-wal`);
